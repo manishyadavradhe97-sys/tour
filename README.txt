@@ -1,15 +1,7 @@
-KASHI DARSHAN — Temple Visitor Website
-========================================
+VARANASI TOUR WEBSITE
 
-Files:
-- index.html: Complete responsive website (HTML, CSS and JavaScript in one file).
+Extract the ZIP and keep index.html together with the pictures folder. Open index.html in a browser. All website images are stored locally in pictures/.
 
-How to run:
-1. Extract the ZIP file.
-2. Open the folder.
-3. Double-click index.html to open it in Chrome, Edge or Firefox.
+Added Swarved Mahamandir Dham (Umraha, Varanasi) with a dedicated image in pictures/swarved-mahamandir.jpg and a tourist-location card. Day 3 itinerary also includes the site.
 
-Notes:
-- The website uses online image URLs, Google Fonts and an embedded Google Map, so an internet connection is needed for those elements.
-- Darshan and aarti timings can change. The website links to the official Shri Kashi Vishwanath Temple portal for current information.
-- This is an independent visitor information website, not the official temple website.
+Image note: The Swarved Mahamandir image is an AI-generated illustrative visual, not a verified photograph of the exact building.
